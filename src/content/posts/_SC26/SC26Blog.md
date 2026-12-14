@@ -42,7 +42,7 @@ Before the start of SC26, I attended the [Conference on Next Generation Arithmet
 As the computational demands of scientific simulations and artificial intelligence continue to grow, simply increasing the amount of available computational hardware is becoming an increasingly expensive solution. An important question being explored at this workshop is whether we can improve computational performance by reconsidering our choice in numerical representation. In particular, how much precision do we actually need, and are we representing numbers in the most efficient way possible?
 
 
-### Rethinking Floating-Point Arithmetic
+### Rethinking Floating Point Arithmetic
 
 The main topic of CoNGA26 was a floating point representation known as posits. [Posits](https://posithub.org/) are an alternative to the IEEE 754 floating point representations that have been the standard for several decades.
 
@@ -81,7 +81,7 @@ As part of the workshop, we were introduced to the use of Google Colab as an env
 Coming from a background in physics, I was already familiar with many of the quantum mechanical principles underlying these systems. However, understanding the physical principles behind quantum computing is quite different from understanding how to implement an algorithm for a quantum computer. Seeing the examples firsthand was a valuable experience.
 
 ### My Takeaways
-I found the discussion surrounding numerical precision particularly interesting. In experimental physics, when developing software to analyze our measurements, it is common to default to doubles without knowing whether that level of precision is required. Using higher precision than necessary safeguards against numerical errors, but it also introduces unnecessary computational load. I am interested in exploring how posits could be incorporated into scientific data analysis. In particular, real-time FPGA-based signal processing. 
+I found the discussion surrounding numerical precision particularly interesting. In experimental physics, when developing software to analyze our measurements, it is common to default to doubles without knowing whether that level of precision is required. Using higher precision than necessary safeguards against numerical errors, but it also introduces unnecessary computational load. I am interested in exploring how posits could be incorporated into scientific data analysis. In particular, real time FPGA based signal processing. 
 
 This workshop was an exceptional introduction into the world of posits and emerging hardware. The list of conference talks can be found [here](https://posithub.org/conga/2026/CoNGA2026.html).
 
@@ -98,7 +98,7 @@ While CoNGA26 focused largely on the arithmetic used to perform computations, th
 
 Having previous experience developing finite element solvers, this presentation immediately caught my attention. I was particularly interested in how the researchers used their understanding of the physical system they wanted to model to develop a more efficient computational method.
 
-From the abstract, one of the major challenges in additive manufacturing is the certification of mission critical components. The physical properties of a 3D-printed component are highly dependent on the manufacturing process, and certification can take over a year. Computational simulations have the potential to significantly accelerate this process, but the large range of spatial and temporal scales involved makes these simulations computationally expensive.
+From the abstract, one of the major challenges in additive manufacturing is the certification of mission critical components. The physical properties of a 3D printed component are highly dependent on the manufacturing process, and certification can take over a year. Computational simulations have the potential to significantly accelerate this process, but the large range of spatial and temporal scales involved makes these simulations computationally expensive.
 
 #### Technical Discussion
 
@@ -117,14 +117,13 @@ An example of the performance of the method can be seen below:
   style="width: 100%;"
 />
 
-
-What makes these results particularly impressive is how closely the performance approaches ideal linear scaling. For the same build geometry and accuracy target, increasing the number of GPUs from 8 to 64 reduced the computation time from 26 minutes and 48 seconds to just 3 minutes and 46 seconds. This corresponds to approximately 89% parallel efficiency relative to the 8-GPU configuration. Given the temporal dependencies associated with heat transfer problems, achieving this level of strong scaling is particularly impressive.
+What makes these results particularly impressive is how closely the performance approaches ideal linear scaling. For the same build geometry and accuracy target, increasing the number of GPUs from 8 to 64 reduced the computation time from 26 minutes and 48 seconds to just 3 minutes and 46 seconds. This is approximately 89% of the ideal linear scaling relative to the 8 GPU configuration. Given the dependencies associated with heat transfer problems, achieving this level of scaling is particularly impressive.
 
 #### My Takeaways
 
 What I found most interesting about this presentation was that the performance improvements were achieved not simply by accelerating an existing numerical method, but by looking at the physical dependencies of the problem itself and using that to determine the most efficient way of scaling with parallel computing. This presentation left me wondering how similar techniques could be applied to other physical systems.
 
-One of the aspects of HPC that I find most interesting is the intersection of physics, mathematics, and computer science. This presentation has shown that understanding the underlying physics can be just as valuable to improving computational performance as understanding the hardware on which the simulation is performed.
+One of the aspects of HPC that I enjoy the most is the intersection of physics, mathematics, and computer science. This presentation has shown that understanding the underlying physics can be just as valuable to improving computational performance as understanding the hardware on which the simulation is performed.
 
 ## SC26: Networking Events
 
@@ -134,7 +133,7 @@ As I approach the completion of my PhD in physics, I have been exploring potenti
 
 The one-on-one career coaching and speed mentoring events provided opportunities to discuss my professional background and potential career paths with experienced members of the HPC community. These discussions encouraged me to think more broadly about the types of positions that would benefit from my research experience and the transferable skills I have developed throughout my graduate studies.
 
-The career fair also provided an opportunity to engage directly with representatives from several companies, most notably Lockheed Martin and Meta. Although these companies operate in very different industries, both address challenging computational problems that require expertise across software and hardware. Learning about the opportunities available at these companies was particularly valuable given my interests in scientific computing, software development, and FPGA-based systems.
+The career fair also provided an opportunity to engage directly with representatives from several companies, most notably Lockheed Martin and Meta. Although these companies operate in very different industries, both address challenging computational problems that require expertise across software and hardware. Learning about the opportunities available at these companies was particularly valuable given my interests in scientific computing, software development, and FPGA based systems.
 
 <img 
   src="/assets/sc26/SC26CareerFair.png" 
@@ -149,7 +148,7 @@ These networking events were a valuable complement to the technical program at S
 
 ## Acknowledgements
 
-Attending CoNGA26 and SC26 was a valuable experience, both technically and professionally. The conferences provided an opportunity to explore new developments in high-performance computing, consider how these developments might be applied to my own research, and learn about potential career opportunities outside of academia.
+Attending CoNGA26 and SC26 was a valuable experience, both technically and professionally. The conferences provided an opportunity to explore new developments in high performance computing, consider how these developments might be applied to my own research, and learn about potential career opportunities outside of academia.
 
 I would like to thank Elizabeth Leake of STEM-Trek and the sponsors whose support helped make my participation in these conferences possible. I greatly appreciate the opportunity to attend and engage with researchers and industry professionals from a variety of technical backgrounds.
 
